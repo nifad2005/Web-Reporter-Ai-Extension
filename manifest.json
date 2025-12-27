@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Pollinations AI Chat",
+  "version": "1.0",
+  "description": "A browser extension to chat with Pollinations AI.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["chat_iframe.html", "chat_iframe.css", "chat_iframe.js"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}

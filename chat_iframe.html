@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pollinations AI Chat</title>
+    <link rel="stylesheet" href="chat_iframe.css">
+</head>
+<body>
+    <div id="chat-container-iframe">
+        <div id="chat-header-iframe">
+            <span>Pollinations AI Chat</span>
+            <div>
+                <input type="radio" id="content-full" name="content-option" value="full" checked>
+                <label for="content-full" style="font-size: 0.8em; margin-right: 5px;">Full</label>
+                <input type="radio" id="content-less" name="content-option" value="less">
+                <label for="content-less" style="font-size: 0.8em; margin-right: 10px;">Less</label>
+                <button id="generate-report-iframe">Generate Report</button>
+                <button id="close-chat-iframe">&times;</button>
+            </div>
+        </div>
+        <div id="chat-window-iframe"></div>
+        <div id="chat-input-area-iframe">
+            <select id="model-select-iframe" style="margin-right: 5px; padding: 8px; border: 1px solid #cfd8dc; border-radius: 20px; background-color: #f5f5f5;">
+                <option value="smart" selected>Smart</option>
+                <option value="intelli">Intelli</option>
+                <option value="research">Research</option>
+            </select>
+            <input type="text" id="user-input-iframe" placeholder="Type your message..." style="flex-grow: 1; padding: 8px; border: 1px solid #cfd8dc; border-radius: 20px; margin-right: 10px;">
+            <button id="send-button-iframe">Send</button>
+        </div>
+    </div>
+    <script src="chat_iframe.js"></script>
+</body>
+</html>
